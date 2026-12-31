@@ -8,8 +8,8 @@
 Math, Simulation
 
 ### 🚀 Performance
-- **Runtime:** 16 ms
-- **Memory:** 12.2 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
